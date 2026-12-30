@@ -288,7 +288,7 @@ class _BookingPageState extends State<BookingPage> {
             ),
             const SizedBox(height: 8),
             DropdownButtonFormField<String>(
-              value: _selectedJam,
+              initialValue: _selectedJam,
               decoration: const InputDecoration(
                 border: OutlineInputBorder(),
                 prefixIcon: Icon(Icons.access_time),
@@ -336,7 +336,7 @@ class _BookingPageState extends State<BookingPage> {
               )
             else
               DropdownButtonFormField<PemanduModel>(
-                value: _selectedPemandu,
+                initialValue: _selectedPemandu,
                 decoration: const InputDecoration(
                   border: OutlineInputBorder(),
                   prefixIcon: Icon(Icons.person_pin),
@@ -393,7 +393,7 @@ class _BookingPageState extends State<BookingPage> {
             ),
             const SizedBox(height: 8),
             DropdownButtonFormField<String>(
-              value: _metodePembayaran,
+              initialValue: _metodePembayaran,
               decoration: const InputDecoration(
                 border: OutlineInputBorder(),
                 prefixIcon: Icon(Icons.payment),
